@@ -1,0 +1,40 @@
+.modal {
+  background:#fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+ width: 300px;
+   border-radius: 30px;
+   margin: 2rem auto;
+}
+
+.modal > div {
+  background: #fff;
+  padding: 2rem 3rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.modal h1 {
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.modal button {
+  padding: 0.5rem 1.5rem;
+  margin: 0.5rem;
+  border: none;
+  border-radius: 5px;
+  background: #007bff;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.modal button:hover {
+  background: #0056b3;
+}
